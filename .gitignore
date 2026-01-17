@@ -8,5 +8,4 @@ frontend/node_modules/
 # Environment variables
 *.env
 
-# Build folders
-frontend/dist/
+
