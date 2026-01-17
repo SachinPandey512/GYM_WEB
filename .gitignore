@@ -1,0 +1,12 @@
+# Node.js dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Logs
+*.log
+
+# Environment variables
+*.env
+
+# Build folders
+frontend/dist/
